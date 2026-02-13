@@ -1,0 +1,15 @@
+# Server Configuration
+    PORT=3000
+    NODE_ENV=development
+    
+    # JWT Secret (CHANGE THIS IN PRODUCTION!)
+    JWT_SECRET=your-secret-key-change-this-in-production
+    
+    # Database
+    DB_PATH=./database.sqlite
+    
+    # Admin Default Credentials (first run only)
+    ADMIN_USERNAME=admin
+    ADMIN_PASSWORD=admin123
+    ADMIN_EMAIL=admin@example.com
+    

@@ -1,0 +1,36 @@
+# Node modules
+    node_modules/
+    npm-debug.log
+    yarn-error.log
+    
+    # Environment variables
+    .env
+    
+    # OS files
+    .DS_Store
+    Thumbs.db
+    *.swp
+    *.swo
+    
+    # IDE files
+    .vscode/
+    .idea/
+    *.sublime-project
+    *.sublime-workspace
+    
+    # Logs
+    logs/
+    *.log
+    
+    # Build files
+    dist/
+    build/
+    
+    # Coverage
+    coverage/
+    .nyc_output/
+    
+    # Temporary files
+    tmp/
+    temp/
+    
